@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+kubeconfig-ci.yaml
+*.tfstate
+*.tfstate.*
+tfplan
+.terraform/
+.terraform.lock.hcl
